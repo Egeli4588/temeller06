@@ -59,8 +59,25 @@ public class temeller : MonoBehaviour
         */
 
         //biraz dinamikleþtirelim
-        int toplam2 = say1 + say2;
-        Debug.Log("girdiðiniz sayýlarýn Toplamý " + toplam2);
+        // int toplam2 = say1 + say2;
+        // Debug.Log("girdiðiniz sayýlarýn Toplamý " + toplam2);
+
+        //Tekli Operatörler x++,x--,++x,--x;
+        // x++  =>   x=x+1
+        // x--  =>   x=x-1
+        //++x  deðere +1 ekle
+
+        int puan = 0;
+        puan++;//1
+        puan++;//2
+        puan++;//3
+        puan--;//2
+        puan--;//1
+        ++puan;//2
+        --puan;//1
+        Debug.Log("Puanýnýz " + puan);
+
+
 
 
 
