@@ -80,13 +80,28 @@ public class temeller : MonoBehaviour
 
         //Atama Operatörü   = , += ,-= , /= ,*=
 
-        int score;// score adýnda bir deðiþken tanýmladýk
-        score = 10;// score deðiþkenine 10 sayýsýný atadýk
-        score += 10;//  score = score +10
-        score -= 5;// score =score -5
-        score *= 2;// score= score*2
-        score /= 5;// score=score/5
-        Debug.Log("Skorumuz : " + score);
+        /* int score;// score adýnda bir deðiþken tanýmladýk
+         score = 10;// score deðiþkenine 10 sayýsýný atadýk
+         score += 10;//  score = score +10
+         score -= 5;// score =score -5
+         score *= 2;// score= score*2
+         score /= 5;// score=score/5
+         Debug.Log("Skorumuz : " + score);
+        */
+
+        //iliþkisel Operatörler <,>,<=,>=, != ,==
+        //!= Eþit deðilse
+        // == Eþitse
+
+        int sayim1 = 15;
+        int sayim2 = 25;
+        Debug.Log(sayim1 < sayim2);
+        Debug.Log(sayim1 > sayim2);
+        Debug.Log(sayim1 <= sayim2);
+        Debug.Log(sayim1 >= sayim2);
+        Debug.Log(sayim1 != sayim2);
+        Debug.Log(sayim1 == sayim2);
+
 
 
        
