@@ -67,15 +67,32 @@ public class temeller : MonoBehaviour
         // x--  =>   x=x-1
         //++x  deðere +1 ekle
 
-        int puan = 0;
-        puan++;//1
-        puan++;//2
-        puan++;//3
-        puan--;//2
-        puan--;//1
-        ++puan;//2
-        --puan;//1
-        Debug.Log("Puanýnýz " + puan);
+        /*   int puan = 0;
+           puan++;//1
+           puan++;//2
+           puan++;//3
+           puan--;//2
+           puan--;//1
+           ++puan;//2
+           --puan;//1
+           Debug.Log("Puanýnýz " + puan);
+        */
+
+        //Atama Operatörü   = , += ,-= , /= ,*=
+
+        int score;// score adýnda bir deðiþken tanýmladýk
+        score = 10;// score deðiþkenine 10 sayýsýný atadýk
+        score += 10;//  score = score +10
+        score -= 5;// score =score -5
+        score *= 2;// score= score*2
+        score /= 5;// score=score/5
+        Debug.Log("Skorumuz : " + score);
+
+
+       
+
+
+
 
 
 
