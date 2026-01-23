@@ -7,6 +7,10 @@ public class temeller : MonoBehaviour
     // program baþladýðýnda 1 kez çalýþýr
     [SerializeField] public int say1;
     [SerializeField] public int say2;
+    [SerializeField] public int Puan;
+    [SerializeField] public int bagajKilo;
+    [SerializeField] public string secim;
+    int sonuc;
 
 
     void Start()
@@ -93,18 +97,118 @@ public class temeller : MonoBehaviour
         //!= Eþit deðilse
         // == Eþitse
 
-        int sayim1 = 15;
-        int sayim2 = 25;
-        Debug.Log(sayim1 < sayim2);
-        Debug.Log(sayim1 > sayim2);
-        Debug.Log(sayim1 <= sayim2);
-        Debug.Log(sayim1 >= sayim2);
-        Debug.Log(sayim1 != sayim2);
-        Debug.Log(sayim1 == sayim2);
+        /* int sayim1 = 15;
+         int sayim2 = 25;
+         Debug.Log(sayim1 < sayim2);
+         Debug.Log(sayim1 > sayim2);
+         Debug.Log(sayim1 <= sayim2);
+         Debug.Log(sayim1 >= sayim2);
+         Debug.Log(sayim1 != sayim2);
+         Debug.Log(sayim1 == sayim2);
+        */
+
+        //Mantýksal Operatörler  &&(ve) (and)  || (veya) or   !  (Deðili)
+        /* string kullaniciAdi = "Ertev";
+         string sifre = "1234";
+         Debug.Log(kullaniciAdi == "Ertev" && sifre == "1234");
+        */
+        /* string kullaniciAdi = "Ertev";
+         string sifre = "1234";
+         Debug.Log(kullaniciAdi == "Ertev1" || sifre == "12345");
+          */
+
+        /* int a = 5;
+         int b = 10;
+         Debug.Log(!(a == b));
+        */
+
+        //Tür Dönüþümleri(type Casting)
+        /*float ondalikliSayi = 10 / 3f;
+        Debug.Log(ondalikliSayi);
+        Debug.Log((int)ondalikliSayi);
+        */
+
+        //karar yapýlarý
+        /* int yas = 17;
+         if (yas>=18)
+         {
+             Debug.Log("Yetiþkindir");
+         }
+         else
+         {
+             Debug.Log("yetiþkin deðildir");
+         }
+        */
+        /* if (Puan<44)
+         {
+             Debug.Log("1");
+         }
+         else if (Puan<54)
+         {
+             Debug.Log("2");
+         }
+         else if (Puan<69)
+         {
+             Debug.Log("3");
+         }
+         else if (Puan<84)
+         {
+             Debug.Log(4);
+         }
+         else
+         {
+             Debug.Log(5);
+         }
+        */
+
+        /*  int aradakiTutar = bagajKilo - 20;
+
+          if (bagajKilo<=20)
+          {
+              Debug.Log("herhangi bir ücret ödemeniz gerekmiyor");
+          }
+          else
+          {
+              aradakiTutar *= 10;
+              Debug.Log("Ödemeniz gereken tutar " + aradakiTutar + " TL");
+          }*/
+
+        //siwtch-case
+        /*  switch (secim)
+          {
+              case "+":
+                  sonuc = say1 + say2;
+                  Debug.Log("sonuc: " + sonuc);
+                  break;
+              case "-":
+                  sonuc = say1- say2;
+                  Debug.Log("sonuc: " + sonuc);
+                  break;
+              case "/":
+                  sonuc = say1 / say2;
+                  Debug.Log("sonuc: " + sonuc);
+                  break;
+              case "*":
+                  sonuc = say1 * say2;
+                  Debug.Log("sonuc: " + sonuc);
+                  break;
+              default:
+                  Debug.Log("hatalý bir giriþ yaptýnýz");
+                  break;
+          }
+        */
+
+
+        for (int i = 1; i <=10; i++)
+        {
+            Debug.Log(i+". Merhaba");
+        }
 
 
 
-       
+
+
+
 
 
 
